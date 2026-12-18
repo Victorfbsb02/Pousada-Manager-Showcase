@@ -6,7 +6,37 @@ A web-based hospitality management system designed around the real operational c
 
 [🚀 Live Demo](https://pousada-manager-villa-demo.onrender.com/pousadas/1/) | [📊 Financial Dashboard](https://pousada-manager-villa-demo.onrender.com/pousadas/1/financeiro/visao/) | [📅 Booking Calendar](https://pousada-manager-villa-demo.onrender.com/pousadas/1/hospedagens/calendario/)
 
+![Pousada Manager dashboard with monthly financial results and operational indicators](assets/screenshots/dashboard.png)
+
 > The demonstration is publicly accessible, uses fictional data, and provides read-only access. The interface is currently available in Portuguese.
+
+## Product Screenshots
+
+The following screenshots show real screens from the public read-only demonstration. All displayed records are fictional.
+
+### Financial Dashboard
+
+![Financial dashboard with revenue, expenses, cash flow, margins, and period comparisons](assets/screenshots/financial-dashboard.png)
+
+Tracks revenue and expenses alongside cash flow and management indicators, helping operators review financial performance for a selected period.
+
+### Booking Calendar
+
+![Booking calendar filtered to room 04, showing its monthly availability](assets/screenshots/booking-calendar.png)
+
+Presents room availability by day and lets staff review the monthly schedule and filter by room.
+
+### Monthly Rentals
+
+![Monthly rental summary showing units, payment status, and expected receipts, with resident names outside the captured area](assets/screenshots/monthly-rentals.png)
+
+Summarizes rental units, expected and received payments, pending balances, and overdue amounts.
+
+### Occupancy Report
+
+![Occupancy report listing daily room inventory and occupied room counts](assets/screenshots/financial-reports.png)
+
+Provides a daily view of room inventory and occupancy to support operational planning and performance review.
 
 ---
 
